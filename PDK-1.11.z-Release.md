@@ -1,4 +1,4 @@
-# PDK 1.11.z (July 2019 Scheduled Monthly Release)
+# July 2019 Scheduled Monthly Release
 
 This is a scheduled monthly .Z release, meaning it should primarily contain bug fixes and enhancements to existing features. Any net-new feature code should utilize [feature flags](https://martinfowler.com/articles/feature-toggles.html).
 
