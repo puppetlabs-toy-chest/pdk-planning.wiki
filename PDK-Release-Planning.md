@@ -1,5 +1,3 @@
-# PDK Release Planning
-
 ## Upcoming Releases
 
 * [[PDK 1.11.z (July 2019 SMR)|PDK 1.11.z Release]]
