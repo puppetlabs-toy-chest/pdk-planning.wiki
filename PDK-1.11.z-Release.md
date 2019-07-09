@@ -15,6 +15,7 @@ Note: The following tickets are **tentatively** under consideration for this rel
 
 - [ ] [PDK-1360: Faster PDK Installs and Upgrades (Windows/MSI)](https://tickets.puppetlabs.com/browse/PDK-1360)
 - [ ] [PDK-1358: Add RHEL 8 to PDK packaging config and pipelines](https://tickets.puppetlabs.com/browse/PDK-1358)
+- [ ] [PDK-1397: Add Fedora 30 as supported PDK platform](https://tickets.puppetlabs.com/browse/PDK-1397)
 - [ ] [PDK-641: `pdk bundle exec` should pass through the terminal to childprocesses](https://tickets.puppetlabs.com/browse/PDK-641)
 - [ ] [PDK-1047: Create missing test skeletons when converting a module](https://tickets.puppetlabs.com/browse/PDK-1047)
 - [ ] [PDK-1363: Converting a module should apply with moduleroot_init templates](https://tickets.puppetlabs.com/browse/PDK-1363)
