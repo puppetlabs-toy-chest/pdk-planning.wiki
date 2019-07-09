@@ -1,6 +1,10 @@
-## Upcoming Releases
+## Next Release
 
-* [[PDK 1.11.z (July 2019 SMR)|PDK 1.11.z Release]]
+* [[PDK 1.11.z (July 2019)|PDK 1.11.z Release]]
+
+## Future Releases
+
+* [[PDK 1.12.0 (August 2019)|PDK 1.12.0 Release]]
 
 ## Previous Releases
 
