@@ -9,7 +9,7 @@ Note: The following tickets are **tentatively** under consideration for this rel
 
 ## Bug Fixes
 
-- [ ] [PDK-1433: `pdk validate ruby` fails on macOS due to incorrect permissions in rubocop-i18n gem](https://tickets.puppetlabs.com/browse/PDK-1433)
+- [x] [PDK-1433: `pdk validate ruby` fails on macOS due to incorrect permissions in rubocop-i18n gem](https://tickets.puppetlabs.com/browse/PDK-1433)
 
 ## Enhancements
 
